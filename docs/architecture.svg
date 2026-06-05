@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#0b1020"/>
+  <text x="600" y="52" text-anchor="middle" fill="#e5e7eb" font-family="Inter,Arial" font-size="30" font-weight="700">FIND EVIL Agent — Read-Only DFIR MCP Architecture</text>
+  <defs>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.35"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#38bdf8"/></marker>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="70" y="140" width="260" height="160" rx="18" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+    <text x="200" y="180" text-anchor="middle" fill="#f8fafc" font-family="Inter,Arial" font-size="22" font-weight="700">AI IR Agent</text>
+    <text x="95" y="215" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• plans triage steps</text>
+    <text x="95" y="240" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• calls typed MCP tools</text>
+    <text x="95" y="265" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• cites evidence before claims</text>
+
+    <rect x="460" y="120" width="340" height="220" rx="18" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
+    <text x="630" y="160" text-anchor="middle" fill="#f8fafc" font-family="Inter,Arial" font-size="22" font-weight="700">Custom MCP Server</text>
+    <text x="490" y="195" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• no generic shell exposed</text>
+    <text x="490" y="220" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• path sandbox: FIND_EVIL_CASE_ROOT</text>
+    <text x="490" y="245" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• bounded outputs + hashes</text>
+    <text x="490" y="270" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• evidence vs inference separation</text>
+    <text x="490" y="305" fill="#93c5fd" font-family="Inter,Arial" font-size="14">Tools: list, hash, strings, timeline, analyze, correlate, report, integrity</text>
+
+    <rect x="920" y="140" width="250" height="160" rx="18" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+    <text x="1045" y="180" text-anchor="middle" fill="#f8fafc" font-family="Inter,Arial" font-size="22" font-weight="700">Evidence Case Root</text>
+    <text x="945" y="215" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• disk / memory / logs</text>
+    <text x="945" y="240" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• original artifacts preserved</text>
+    <text x="945" y="265" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">• hash manifest before/after</text>
+
+    <rect x="230" y="500" width="760" height="150" rx="18" fill="#111827" stroke="#22c55e" stroke-width="2"/>
+    <text x="610" y="540" text-anchor="middle" fill="#f8fafc" font-family="Inter,Arial" font-size="22" font-weight="700">Structured Triage Report</text>
+    <text x="265" y="580" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">confirmed_evidence: artifact + line + hash + exact observed text</text>
+    <text x="265" y="605" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">inferences: cautious analyst hypotheses, never overclaimed</text>
+    <text x="265" y="630" fill="#cbd5e1" font-family="Inter,Arial" font-size="15">recommended_next_steps: validation path for SIFT/Volatility/Plaso/YARA</text>
+  </g>
+  <line x1="330" y1="220" x2="455" y2="220" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="395" y="205" text-anchor="middle" fill="#7dd3fc" font-family="Inter,Arial" font-size="14">stdio MCP calls</text>
+  <line x1="800" y1="220" x2="915" y2="220" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="860" y="205" text-anchor="middle" fill="#7dd3fc" font-family="Inter,Arial" font-size="14">read-only reads</text>
+  <line x1="630" y1="340" x2="630" y2="495" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="720" y="430" fill="#7dd3fc" font-family="Inter,Arial" font-size="14">bounded JSON evidence</text>
+  <text x="600" y="710" text-anchor="middle" fill="#94a3b8" font-family="Inter,Arial" font-size="15">Security boundary is architectural: the agent cannot modify evidence because the MCP server exposes no write/destructive primitive.</text>
+</svg>
