@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "find-evil-agent"
+version = "0.1.0"
+description = "Read-only DFIR MCP tools and autonomous triage scaffold for the SANS FIND EVIL hackathon"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+find-evil-mcp = "find_evil_mcp.server:main"
+find-evil-smoke = "find_evil_mcp.smoke:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

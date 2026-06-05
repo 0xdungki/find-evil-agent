@@ -1,0 +1,5 @@
+2026-06-01T03:14:22Z INFO user alice logged in from 10.0.2.15
+2026-06-01T03:16:02Z WARN powershell encodedcommand SQBFAFgA suspicious parent=winword.exe pid=4412
+2026-06-01T03:17:44Z INFO rundll32.exe loaded benign.dll
+2026-06-01T03:18:51Z ALERT connection to 185.199.110.153:443 by powershell.exe
+2026-06-01T03:20:03Z WARN persistence registry Run key added HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\Updater -> powershell -w hidden
